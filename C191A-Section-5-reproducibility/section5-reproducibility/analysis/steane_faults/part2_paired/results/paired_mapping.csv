@@ -1,0 +1,46 @@
+marker,marker_id,wire,figure_gate_before,unencoded_injection,steane_injection,steane_segment,steane_op_index,steane_evaluation,conditional_on,x_pdf,y_pdf
+1,q1-1,q1,input,input of q1 (before any gate),"q1.d3 (input qubit), before the encoder",A prepare,39,alice probe,,95.0,15.0
+2,q1-2,q1,CNOT control,"q1, after CX q1->a1","q1.d3, after the transversal CNOT q1->a1, before Alice's Q",E Alice Bell gates,408,alice probe,,438.0,15.0
+3,q1-3,q1,H,"q1, after H q1","q1.d3, after the transversal H, before Alice's Q",E Alice Bell gates,422,alice probe,,487.0,15.0
+4,a1-1,a1,input,input |0> of a1 (before any gate),"a1.d3 (|0> on d3), before the encoder",A prepare,39,bell probe,,95.0,44.0
+5,a1-2,a1,H,"a1, after H a1","a1.d3, after the transversal H, before the transversal CNOT and Q",B Bell pairs,127,bell probe,,144.0,44.0
+6,a1-3,a1,CNOT control,"a1, after CX a1->b1","a1.d3, after the transversal CNOT a1->b1, before Q on a1 and b1",B Bell pairs,141,bell probe,,193.0,44.0
+7,a1-4,a1,CNOT target,"a1, after CX q1->a1","a1.d3, after the transversal CNOT q1->a1, before Alice's Q",E Alice Bell gates,408,alice probe,,438.0,44.0
+8,q2-1,q2,input,input of q2 (before any gate),"q2.d3 (input qubit), before the encoder",A prepare,39,alice probe,,95.0,73.0
+9,q2-2,q2,CNOT control,"q2, after CX q2->a2","q2.d3, after the transversal CNOT q2->a2, before Alice's Q",E Alice Bell gates,415,alice probe,,438.0,73.0
+10,q2-3,q2,H,"q2, after H q2","q2.d3, after the transversal H, before Alice's Q",E Alice Bell gates,429,alice probe,,487.0,73.0
+11,a2-1,a2,input,input |0> of a2 (before any gate),"a2.d3 (|0> on d3), before the encoder",A prepare,39,bell probe,,95.0,102.0
+12,a2-2,a2,H,"a2, after H a2","a2.d3, after the transversal H, before the transversal CNOT and Q",B Bell pairs,134,bell probe,,144.0,102.0
+13,a2-3,a2,CNOT control,"a2, after CX a2->b2","a2.d3, after the transversal CNOT a2->b2, before Q on a2 and b2",B Bell pairs,148,bell probe,,193.0,102.0
+14,a2-4,a2,CNOT target,"a2, after CX q2->a2","a2.d3, after the transversal CNOT q2->a2, before Alice's Q",E Alice Bell gates,415,alice probe,,438.0,102.0
+15,b1-1,b1,input,input |0> of b1 (before any gate),"b1.d3 (|0> on d3), before the encoder",A prepare,39,bell probe,,95.0,131.0
+16,b1-2,b1,CNOT target,"b1, after CX a1->b1","b1.d3, after the transversal CNOT a1->b1, before Q on a1 and b1",B Bell pairs,141,bell probe,,193.0,131.0
+17,b1-3,b1,P(+0.125pi),"b1, after P(0.393) b1","b1.d3 (decoded), after P(0.393) b1 of the physical CT",D CT window,pre:8,direct,,242.0,131.0
+18,b1-4,b1,CNOT control,"b1, after CX b1->b2","b1.d3 (decoded), after CX b1->b2 of the physical CT",D CT window,pre:10,direct,,291.0,131.0
+19,b1-5,b1,CNOT control,"b1, after CX b1->b2","b1.d3 (decoded), after CX b1->b2 of the physical CT",D CT window,pre:12,direct,,389.0,131.0
+20,b1-6,b1,X,"b1, after [t1] X b1","b1.d3 (decoded), after [t1] X b1 in C_m",J feedforward,t1:0,direct,t1 = 1,585.0,131.0
+21,b1-7,b1,P(+0.250pi),"b1, after [t1] P(0.785) b1","b1.d3 (decoded), after [t1] P(0.785) b1 in C_m",J feedforward,t1:1,direct,t1 = 1,634.0,131.0
+22,b1-8,b1,CNOT control,"b1, after [t1] CX b1->b2","b1.d3 (decoded), after [t1] CX b1->b2 in C_m",J feedforward,t1:3,direct,t1 = 1,683.0,131.0
+23,b1-9,b1,CNOT control,"b1, after [t1] CX b1->b2","b1.d3 (decoded), after [t1] CX b1->b2 in C_m",J feedforward,t1:5,direct,t1 = 1,781.0,131.0
+24,b1-10,b1,P(+0.250pi),"b1, after [t2] P(0.785) b1","b1.d3 (decoded), after [t2] P(0.785) b1 in C_m",J feedforward,t2:1,direct,t2 = 1,928.0,131.0
+25,b1-11,b1,CNOT control,"b1, after [t2] CX b1->b2","b1.d3 (decoded), after [t2] CX b1->b2 in C_m",J feedforward,t2:3,direct,t2 = 1,977.0,131.0
+26,b1-12,b1,CNOT control,"b1, after [t2] CX b1->b2","b1.d3 (decoded), after [t2] CX b1->b2 in C_m",J feedforward,t2:5,direct,t2 = 1,1075.0,131.0
+27,b1-13,b1,T†,"b1, after [t2] Tdg b1","b1.d3 (decoded), after [t2] Tdg b1 in C_m",J feedforward,t2:6,direct,t2 = 1,1124.0,131.0
+28,b1-14,b1,Z,"b1, after [s1] Z b1","b1.d3 (decoded), after [s1] Z b1 in C_m",J feedforward,s1:0,direct,s1 = 1,1173.0,131.0
+29,b2-1,b2,input,input |0> of b2 (before any gate),"b2.d3 (|0> on d3), before the encoder",A prepare,39,bell probe,,95.0,160.0
+30,b2-2,b2,CNOT target,"b2, after CX a2->b2","b2.d3, after the transversal CNOT a2->b2, before Q on a2 and b2",B Bell pairs,148,bell probe,,193.0,160.0
+31,b2-3,b2,P(+0.125pi),"b2, after P(0.393) b2","b2.d3 (decoded), after P(0.393) b2 of the physical CT",D CT window,pre:9,direct,,242.0,160.0
+32,b2-4,b2,CNOT target,"b2, after CX b1->b2","b2.d3 (decoded), after CX b1->b2 of the physical CT",D CT window,pre:10,direct,,291.0,160.0
+33,b2-5,b2,P(-0.125pi),"b2, after P(-0.393) b2","b2.d3 (decoded), after P(-0.393) b2 of the physical CT",D CT window,pre:11,direct,,340.0,160.0
+34,b2-6,b2,CNOT target,"b2, after CX b1->b2","b2.d3 (decoded), after CX b1->b2 of the physical CT",D CT window,pre:12,direct,,389.0,160.0
+35,b2-7,b2,P(+0.250pi),"b2, after [t1] P(0.785) b2","b2.d3 (decoded), after [t1] P(0.785) b2 in C_m",J feedforward,t1:2,direct,t1 = 1,634.0,160.0
+36,b2-8,b2,CNOT target,"b2, after [t1] CX b1->b2","b2.d3 (decoded), after [t1] CX b1->b2 in C_m",J feedforward,t1:3,direct,t1 = 1,683.0,160.0
+37,b2-9,b2,P(-0.250pi),"b2, after [t1] P(-0.785) b2","b2.d3 (decoded), after [t1] P(-0.785) b2 in C_m",J feedforward,t1:4,direct,t1 = 1,732.0,160.0
+38,b2-10,b2,CNOT target,"b2, after [t1] CX b1->b2","b2.d3 (decoded), after [t1] CX b1->b2 in C_m",J feedforward,t1:5,direct,t1 = 1,781.0,160.0
+39,b2-11,b2,T†,"b2, after [t1] Tdg b2","b2.d3 (decoded), after [t1] Tdg b2 in C_m",J feedforward,t1:6,direct,t1 = 1,830.0,160.0
+40,b2-12,b2,X,"b2, after [t2] X b2","b2.d3 (decoded), after [t2] X b2 in C_m",J feedforward,t2:0,direct,t2 = 1,879.0,160.0
+41,b2-13,b2,P(+0.250pi),"b2, after [t2] P(0.785) b2","b2.d3 (decoded), after [t2] P(0.785) b2 in C_m",J feedforward,t2:2,direct,t2 = 1,928.0,160.0
+42,b2-14,b2,CNOT target,"b2, after [t2] CX b1->b2","b2.d3 (decoded), after [t2] CX b1->b2 in C_m",J feedforward,t2:3,direct,t2 = 1,977.0,160.0
+43,b2-15,b2,P(-0.250pi),"b2, after [t2] P(-0.785) b2","b2.d3 (decoded), after [t2] P(-0.785) b2 in C_m",J feedforward,t2:4,direct,t2 = 1,1026.0,160.0
+44,b2-16,b2,CNOT target,"b2, after [t2] CX b1->b2","b2.d3 (decoded), after [t2] CX b1->b2 in C_m",J feedforward,t2:5,direct,t2 = 1,1075.0,160.0
+45,b2-17,b2,Z,"b2, after [s2] Z b2","b2.d3 (decoded), after [s2] Z b2 in C_m",J feedforward,s2:0,direct,s2 = 1,1222.0,160.0

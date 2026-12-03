@@ -1,0 +1,11 @@
+paired_study.py started 2026-12-03T05:32:11+00:00
+Python 3.13.18, Qiskit 2.6.2, Aer 0.18.4, NumPy 2.5.3
+probes: 36 Steane faults inside encoded blocks, every probe deterministic (8 shots)
+exact per-branch probabilities: 5760 values, max |Aer - circuit_model| = 6.2e-17
+sampled runs: 360 x 4096 shots with mid-circuit measurement and if_test; largest deviation from the exact pass rate 2.94 standard deviations (both statistics)
+|++>                   main: C_m faults counted in the bran unencoded 0.4135  Steane 0.5246  (Steane better 10, equal 80, unencoded better 0)
+|++>                   all 16 branches                      unencoded 0.5816  Steane 0.6927  (Steane better 10, equal 80, unencoded better 0)
+(|00> + i|11>)/sqrt2   main: C_m faults counted in the bran unencoded 0.2222  Steane 0.4000  (Steane better 16, equal 74, unencoded better 0)
+(|00> + i|11>)/sqrt2   all 16 branches                      unencoded 0.4125  Steane 0.5903  (Steane better 16, equal 74, unencoded better 0)
+checks passed (96s)
+figure, tables and English text rebuilt by make_paired_outputs.py

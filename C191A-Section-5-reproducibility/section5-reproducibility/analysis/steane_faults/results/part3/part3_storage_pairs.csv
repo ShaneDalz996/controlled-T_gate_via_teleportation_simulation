@@ -1,0 +1,7 @@
+version,category,pairs,mean_pass
+unencoded,different blocks,4,6.25927e-34
+unencoded,"same block, X+Z on one qubit",2,0
+steane,different blocks,196,1
+steane,"same block, X+Z on different qubits",84,1
+steane,"same block, X+Z on one qubit",14,1
+steane,"same block, same type (X+X or Z+Z)",84,1.82963e-33

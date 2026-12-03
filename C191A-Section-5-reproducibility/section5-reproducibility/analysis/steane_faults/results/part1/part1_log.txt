@@ -1,0 +1,4 @@
+Part 1: 48 fixed single-fault cases (13 locations x X/Z x 2 versions, minus not-applicable rows)
+Aer exact recomputation: max |model - Aer| = 5.0e-16 over 240 values
+Aer sampled asymmetric input (4000 shots, mid-circuit measurement): largest |z| = 2.39
+check passed (10s)

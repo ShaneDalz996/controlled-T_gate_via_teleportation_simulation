@@ -1,0 +1,4 @@
+++: unencoded 41.352794%, Steane 52.463905%, +11.111111 pp, better / same / worse (10, 80, 0)
+ent: unencoded 22.222222%, Steane 40.000000%, +17.777778 pp, better / same / worse (16, 74, 0)
+Verified 360 arms, 16 Bell outcomes and 4096 sampled shots each.
+Sites with any difference: 2 3 5 6 7 9 10 12 13 14 16 30

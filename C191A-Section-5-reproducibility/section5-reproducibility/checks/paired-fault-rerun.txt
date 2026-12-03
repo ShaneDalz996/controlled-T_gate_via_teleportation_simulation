@@ -1,0 +1,49 @@
+seed=191, 256 shots per arm, 36 paired trials
+Clean baseline: 256/256 pass, 16 Bell branches
+stage              wire fault  syndrome  effect    bare Steane
+pre_ct             b2   X@d5   110/000   I            0    256
+pre_ct             b2   X@d1   010/000   I            0    256
+pre_ct             b2   Y@d5   110/110   I            0    256
+pre_ct             b2   Y@d1   010/010   I            0    256
+pre_ct             b2   Z@d6   000/111   I            0    256
+pre_ct             b2   Z@d1   000/010   I            0    256
+bare_ct_out        b1   X      000/000   X            0      0
+bare_ct_out        b2   X      000/000   X            0      0
+bare_ct_out        b2   Y      000/000   Y            0      0
+bare_ct_out        b1   Y      000/000   Y            0      0
+bare_ct_out        b1   Z      000/000   Z            0      0
+bare_ct_out        b2   Z      000/000   Z            0      0
+encoded_wait       b1   X@d6   111/000   I            0    256
+encoded_wait       b2   X@d0   001/000   I            0    256
+encoded_wait       b1   Y@d5   110/110   I            0    256
+encoded_wait       b1   Y@d6   111/111   I            0    256
+encoded_wait       b1   Z@d5   000/110   I            0    256
+encoded_wait       b1   Z@d0   000/001   I            0    256
+alice_before_Q     a2   X@d2   100/000   I            0    256
+alice_before_Q     q1   X@d2   100/000   I            0    256
+alice_before_Q     q2   Y@d6   111/111   I            0    256
+alice_before_Q     a1   Y@d0   001/001   I            0    256
+alice_before_Q     a2   Z@d5   000/110   I            0    256
+alice_before_Q     a1   Z@d2   000/100   I            0    256
+alice_readout      q1   X      -         X            0      0
+alice_readout      q2   X      -         X            0      0
+alice_readout      q2   Y      -         Y            0      0
+alice_readout      q1   Y      -         Y            0      0
+alice_readout      q2   Z      -         Z          256    256
+alice_readout      a1   Z      -         Z          256    256
+bob_after_decode   b2   X      -         X            0      0
+bob_after_decode   b1   X      -         X            0      0
+bob_after_decode   b1   Y      -         Y            0      0
+bob_after_decode   b2   Y      -         Y            0      0
+bob_after_decode   b1   Z      -         Z            0      0
+bob_after_decode   b2   Z      -         Z            0      0
+
+stage,trial_count,bare_pass,steane_pass,corrected_by_steane
+pre_ct,6,0,6,6
+bare_ct_out,6,0,0,0
+encoded_wait,6,0,6,6
+alice_before_Q,6,0,6,6
+alice_readout,6,2,2,0
+bob_after_decode,6,0,0,0
+Two-site stress case X@d0 X@d1: 011/000, logical X, 0/256 pass
+Minimum Bell branches observed per circuit: 16/16

@@ -1,0 +1,5 @@
+input,rule,pairs,unencoded_mean,steane_mean,difference_pp,steane_better,equal,unencoded_better,unencoded_pass_1,steane_pass_1
+|++>,main: C_m faults counted in the branches where the gate runs,90,0.4135,0.5246,+11.1,10,80,0,22,32
+|++>,all 16 branches,90,0.5816,0.6927,+11.1,10,80,0,22,32
+(|00> + i|11>)/sqrt2,main: C_m faults counted in the branches where the gate runs,90,0.2222,0.4000,+17.8,16,74,0,19,35
+(|00> + i|11>)/sqrt2,all 16 branches,90,0.4125,0.5903,+17.8,16,74,0,19,35
